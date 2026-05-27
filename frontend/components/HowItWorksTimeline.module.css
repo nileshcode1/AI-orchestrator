@@ -1,0 +1,183 @@
+/* --- Timeline UI (How it Works) --- */
+
+.hero {
+  max-width: 800px;
+  margin: 40px auto 60px;
+  text-align: left;
+}
+
+.eyebrow {
+  display: inline-block;
+  background-color: var(--blue-soft);
+  color: var(--blue);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 3rem;
+  line-height: 1.1;
+  font-weight: 600;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.italic {
+  font-style: italic;
+  color: var(--blue);
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.section {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto 100px;
+  padding-top: 20px;
+}
+
+.rail {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  border-top: 2px dotted #cbd5e1;
+  z-index: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.marker {
+  width: 44px;
+  height: 44px;
+  background-color: var(--blue);
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 20px;
+  margin-left: 24px;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+  z-index: 2;
+}
+
+.card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 30px 24px;
+  flex: 1;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+  width: 100%;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.mobileBreak {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+  }
+  .rail {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .mobileBreak {
+    display: inline;
+  }
+
+  .section {
+    padding-left: 20px;
+  }
+
+  .rail {
+    display: block;
+    top: 0;
+    left: 40px;
+    width: 2px;
+    height: 100%;
+    border-top: none;
+    border-left: 2px dotted #cbd5e1;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .step {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .marker {
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 20px;
+    margin-top: 20px;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .card {
+    padding: 24px;
+  }
+}

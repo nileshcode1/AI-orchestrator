@@ -1,0 +1,327 @@
+Hello
+
+# AGA PLATFORM DEVELOPMENT DOCUMENT
+
+## Project: American Grant Association (AGA)
+
+## Goal: Build a Funding Discovery Platform (Like GrantWatch)
+
+---
+
+## 🎯 OBJECTIVE
+
+We are NOT building a normal website.
+
+We are building a:
+
+**Grant Discovery + Funding Intelligence Platform**
+
+Users should be able to:
+
+* Find grants
+* Filter opportunities
+* Get matched grants
+* Subscribe for updates
+* Hire services (GWC)
+
+---
+
+## ⚠️ IMPORTANT POSITIONING (MUST IMPLEMENT)
+
+**We DO NOT provide grants.
+We help users discover and apply for verified funding opportunities.**
+
+---
+
+## 🏗️ WEBSITE STRUCTURE
+
+### Main Menu
+
+* Home
+* Find Grants
+* Grant Database
+* How It Works
+* Pricing
+* Resources
+* About
+* Login / Sign Up
+
+---
+
+## 🏠 HOMEPAGE STRUCTURE
+
+### Section 1 — Hero
+
+**Headline:**
+Find Grants You Actually Qualify For
+
+**Subheadline:**
+Discover verified funding opportunities for nonprofits, startups, and businesses.
+
+**Buttons:**
+
+* Find Grants
+* Check Eligibility
+
+---
+
+### Section 2 — Trust
+
+* Verified sources only
+* No fake grants
+* Real funding opportunities
+
+---
+
+### Section 3 — How It Works
+
+1. Enter your details
+2. We match grants
+3. Get alerts
+4. Apply
+
+---
+
+### Section 4 — Featured Grants
+
+Display 3–5 grants:
+
+* Grant name
+* Funding amount
+* Deadline
+
+**Button:** View All Grants
+
+---
+
+### Section 5 — CTA
+
+* Get Free Grant List
+* Start Finding Grants
+
+---
+
+## 🧩 CORE FEATURE — GRANT DATABASE
+
+### Custom Post Type: “Grants”
+
+Each grant must include:
+
+* Grant Name
+* Funding Amount
+* Category
+* Eligibility
+* Location
+* Deadline
+* Description
+* Source link
+
+---
+
+### FILTER SYSTEM (VERY IMPORTANT)
+
+Users should filter by:
+
+* Location
+* Industry
+* Organization type
+* Funding amount
+* Deadline
+
+**Requirement:** AJAX filtering (no page reload)
+
+---
+
+## 🔍 FIND GRANTS PAGE
+
+* Search bar
+* Filters
+* Results grid
+
+Each card should show:
+
+* Title
+* Amount
+* Short description
+* Deadline
+* View Details button
+
+---
+
+## 📄 GRANT DETAIL PAGE
+
+Display:
+
+* Full description
+* Eligibility
+* Funding amount
+* Deadline
+* Official source link
+
+**CTA:**
+Need help applying? → Redirect to GWC
+
+---
+
+## 🤖 GRANT MATCHING TOOL
+
+### Page: Check Eligibility
+
+Form fields:
+
+* Organization type
+* Industry
+* Location
+* Funding need
+
+After submission:
+
+* Show matching grants
+* Capture email
+
+---
+
+## 💰 MONETIZATION SYSTEM
+
+### Free Plan
+
+* Limited access
+* Few grants visible
+
+---
+
+### Paid Plan ($19–$49/month)
+
+* Full database
+* Grant alerts
+* Premium grants
+
+---
+
+### Integration
+
+* Stripe / Razorpay
+* User login system
+
+---
+
+## 📧 LEAD CAPTURE
+
+### Lead Magnet Page
+
+**Title:**
+Top 50 Grants Available This Month
+
+User enters email → receives list
+
+---
+
+## 🔔 EMAIL SYSTEM
+
+* Weekly grant alerts
+* Deadline reminders
+
+---
+
+## 📅 GRANT CALENDAR
+
+Display:
+
+* Upcoming deadlines
+
+---
+
+## 📚 RESOURCES SECTION
+
+Blog topics:
+
+* Grants for nonprofits
+* Small business grants USA
+* How to apply for grants
+
+---
+
+## 🔗 INTEGRATION WITH GWC
+
+Add across platform:
+
+**Need help applying? → GrantWritingCompany.com**
+
+---
+
+## 🎨 DESIGN GUIDELINES
+
+* Clean and professional
+* White + blue color scheme
+* Trust-focused design
+* Minimal distractions
+* Platform-style layout
+
+---
+
+## ⚙️ TECH REQUIREMENTS
+
+Platform: WordPress
+
+Use:
+
+* Custom Post Type (Grants)
+* Advanced Custom Fields (ACF)
+* AJAX filtering
+* Membership plugin
+* Payment integration
+
+---
+
+## 🚀 DEVELOPMENT PHASES
+
+### Phase 1 (7–10 days)
+
+* Homepage
+* Basic grant database
+* Filters
+* Lead magnet
+
+---
+
+### Phase 2
+
+* Login system
+* Subscription system
+* Grant matching tool
+
+---
+
+### Phase 3
+
+* Automation
+* AI matching
+* Scaling
+
+---
+
+## ⚠️ FINAL INSTRUCTION
+
+This is NOT a blog or service website.
+
+This is a **platform**.
+
+Focus on:
+
+* Speed
+* Usability
+* Database performance
+* Filtering experience
+
+---
+
+## 💥 EXPECTED OUTCOME
+
+After completion:
+
+* Run Meta ads
+* Capture leads
+* Convert to subscriptions
+* Upsell GWC services
+
+---

@@ -1,0 +1,468 @@
+/* Pricing page-scoped styles */
+
+.page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before,
+.page::after {
+  content: "";
+  position: absolute;
+  inset: auto;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.page::before {
+  width: 280px;
+  height: 280px;
+  top: 80px;
+  right: -120px;
+  background: rgba(37, 99, 235, 0.08);
+  filter: blur(12px);
+}
+
+.page::after {
+  width: 180px;
+  height: 180px;
+  left: -60px;
+  top: 240px;
+  background: rgba(245, 158, 11, 0.08);
+  filter: blur(10px);
+}
+
+.hero {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 72px 40px 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.heroInner {
+  display: grid;
+  justify-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(37, 99, 235, 0.16);
+  backdrop-filter: blur(10px);
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+}
+
+.title {
+  margin: 24px 0 0;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  max-width: 16ch;
+  color: #0f172a;
+  text-wrap: balance;
+}
+
+.title em {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #d97706;
+}
+
+.subhead {
+  margin: 18px 0 0;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #536173;
+  max-width: 60ch;
+}
+
+.grid {
+  max-width: 1180px;
+  margin: 56px auto 0;
+  padding: 0 40px 80px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 24px;
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.06),
+    0 1px 2px rgba(15, 23, 42, 0.04);
+  backdrop-filter: blur(12px);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 22px 44px rgba(15, 23, 42, 0.1),
+    0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.cardFeatured {
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(37, 99, 235, 0.16),
+      transparent 42%
+    ),
+    linear-gradient(180deg, #ffffff 0%, #eef4ff 100%);
+  border-color: rgba(37, 99, 235, 0.25);
+  box-shadow:
+    0 18px 40px rgba(37, 99, 235, 0.14),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset;
+}
+
+.cardPremium {
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(217, 119, 6, 0.16),
+      transparent 42%
+    ),
+    linear-gradient(180deg, #ffffff 0%, #fff6ea 100%);
+  border-color: rgba(217, 119, 6, 0.22);
+  box-shadow:
+    0 18px 40px rgba(217, 119, 6, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.92) inset;
+}
+
+.cardTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.planBadge {
+  padding: 5px 12px;
+  border-radius: 999px;
+  align-self: flex-start;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planBadgeDefault {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.planBadgeFeatured {
+  background: linear-gradient(180deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+.aiPill {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(217, 119, 6, 0.12);
+  color: #b45309;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.planName {
+  margin: 0;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.planDesc {
+  margin: 10px 0 0;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #5b6778;
+}
+
+.priceBlock {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.pricePrefix {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: #0f172a;
+}
+
+.priceValue {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 800;
+  font-size: 58px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+
+.priceSuffix {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #657386;
+}
+
+.altPrice {
+  margin: -6px 0 0;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #6b7280;
+}
+
+.cta {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.ctaArrow {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.ctaDefault {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #d7dee8;
+}
+
+.ctaFeatured {
+  border: none;
+  color: #ffffff;
+  background: linear-gradient(180deg, #2563eb, #1d4ed8);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28);
+}
+
+.divider {
+  height: 1px;
+  background: rgba(148, 163, 184, 0.22);
+}
+
+.dividerFeatured {
+  background: rgba(37, 99, 235, 0.18);
+}
+
+.featureHeading {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.featureHeadingFeatured {
+  color: #1d4ed8;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #344054;
+}
+
+.featureList li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  align-items: start;
+  gap: 10px;
+}
+
+.checkIcon {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.12);
+  position: relative;
+  margin-top: 2px;
+}
+
+.checkIcon::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  width: 6px;
+  height: 3px;
+  border-left: 2px solid #1d4ed8;
+  border-bottom: 2px solid #1d4ed8;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cardFeatured,
+  .cardPremium {
+    transform: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding: 54px 24px 0;
+  }
+
+  .grid {
+    padding: 0 24px 64px;
+    margin-top: 44px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  .priceValue {
+    font-size: 52px;
+  }
+}
